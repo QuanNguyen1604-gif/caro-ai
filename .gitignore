@@ -1,0 +1,8 @@
+# Build output
+out/
+*.class
+
+# Reports and slides
+*.pdf
+*.pptx
+*.docx
